@@ -1,0 +1,18 @@
+#Gradle automation files
+.gradle/
+build/
+
+#intelliJ IDEA configs
+.idea/
+*.iml
+*.iws
+
+#operating system junk
+.DS_Store
+Thumbs.db
+
+#environment and secrets
+.env
+
+#personal blueprints 
+reports/blueprintv1.md
