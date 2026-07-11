@@ -1,5 +1,9 @@
 build/
 
 *.iml
+.gradle/
+.kotlin/
+.idea/
+
 
 
