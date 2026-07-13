@@ -1,6 +1,7 @@
 package com.synflow.domain.models
 
 import java.util.UUID
+import kotlin.time.Clock
 
 data class ProjectRequestsEvent (
     val id : String = UUID.randomUUID().toString(),
@@ -8,5 +9,6 @@ data class ProjectRequestsEvent (
     val description: String,
     val repoName : String,
     val targetLanguage : String,
-    val timestamp: Long
+    val timestamp: Long =  Clock.System.now().toEpochMilliseconds()
 )
+
